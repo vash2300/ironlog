@@ -34,3 +34,6 @@ The editable source is in `src/` (CSS, HTML, and the JavaScript split into modul
 
 # Disclaimer
 This web app was made with the help of claude ai.
+
+<img width="804" height="894" alt="image" src="https://github.com/user-attachments/assets/da3c4525-eb75-44a5-ab5e-13678b7b26cb" />
+
